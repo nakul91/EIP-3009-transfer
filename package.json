@@ -1,0 +1,21 @@
+{
+  "name": "usdc-eip3009-transfer",
+  "version": "1.0.0",
+  "description": "EIP-3009 USDC transfer with authorization - Alice signs, Cindy relays",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "alice": "node alice/sign-authorization.js",
+    "cindy": "node cindy/relay-server.js",
+    "test": "node test/example.js"
+  },
+  "dependencies": {
+    "ethers": "^6.8.0",
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1"
+  },
+  "keywords": ["ethereum", "usdc", "eip-3009", "gasless", "meta-transactions"],
+  "author": "Your Name",
+  "license": "MIT"
+}
